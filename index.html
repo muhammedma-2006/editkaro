@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Editkaro.in — Cut. Grade. Ship.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo"><span class="dot"></span>EDITKARO<span style="color:var(--text-faint)">.in</span></div>
+    <nav class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:18px;">
+      <a href="#contact" class="nav-cta">Start a project</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <a href="#work">Work</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Social media &amp; video editing agency</div>
+        <h1>We cut<br><span class="line2">the noise,</span><br>ship the <span class="accent">story.</span></h1>
+        <p class="hero-sub">Editkaro.in turns raw footage into scroll-stopping shorts, cinematic long-form, and campaigns that actually convert — one timeline at a time.</p>
+      </div>
+      <div class="hero-meta">
+        <div class="stat"><div class="num">180+</div><div class="label">Projects delivered</div></div>
+        <div class="stat"><div class="num">9</div><div class="label">Formats mastered</div></div>
+        <div class="stat"><div class="num">48h</div><div class="label">Avg. turnaround</div></div>
+      </div>
+    </div>
+
+    <div class="hero-tape">
+      <div class="tape-track">
+        SHORT-FORM <span>//</span> LONG-FORM <span>//</span> GAMING <span>//</span> FOOTBALL EDITS <span>//</span> ECOMMERCE ADS <span>//</span> DOCUMENTARY <span>//</span> COLOR GRADING <span>//</span> ANIME <span>//</span> ADS <span>//</span>
+        SHORT-FORM <span>//</span> LONG-FORM <span>//</span> GAMING <span>//</span> FOOTBALL EDITS <span>//</span> ECOMMERCE ADS <span>//</span> DOCUMENTARY <span>//</span> COLOR GRADING <span>//</span> ANIME <span>//</span> ADS <span>//</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="timeline-section wrap" id="work">
+  <div class="timeline-head">
+    <h2>Selected work</h2>
+    <div class="timecode" id="timecodeLabel">00:00:00:00 — ALL CLIPS</div>
+  </div>
+
+  <div class="timeline">
+    <div class="ruler"></div>
+    <div class="clip-track" id="clipTrack">
+      <button class="clip active" data-filter="all"><span class="n">00</span> All Clips</button>
+      <button class="clip" data-filter="short-form"><span class="n">01</span> Short-Form</button>
+      <button class="clip" data-filter="long-form"><span class="n">02</span> Long-Form</button>
+      <button class="clip" data-filter="gaming"><span class="n">03</span> Gaming</button>
+      <button class="clip" data-filter="football"><span class="n">04</span> Football Edits</button>
+      <button class="clip" data-filter="ecommerce"><span class="n">05</span> eCommerce Ads</button>
+      <button class="clip" data-filter="documentary"><span class="n">06</span> Documentary</button>
+      <button class="clip" data-filter="grading"><span class="n">07</span> Color Grading</button>
+      <button class="clip" data-filter="anime"><span class="n">08</span> Anime</button>
+      <button class="clip" data-filter="ads"><span class="n">09</span> Ads</button>
+    </div>
+    <div class="playhead-row">
+      <span>PLAY</span>
+      <div class="playhead-bar"><div class="playhead" id="playhead" style="left:0%"></div></div>
+      <span id="clipCount">10 clips</span>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio wrap">
+  <div class="grid" id="grid"></div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <div class="lightbox-thumb" id="lightboxThumb">
+      <button class="lightbox-close" id="lightboxClose">✕</button>
+      <div class="play-btn" style="width:64px;height:64px;">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+    <div class="lightbox-body">
+      <div class="eyebrow" id="lightboxCat">Category</div>
+      <h3 id="lightboxTitle">Title</h3>
+      <p id="lightboxDesc">Description</p>
+    </div>
+  </div>
+</div>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="eyebrow" style="margin-bottom:26px;">What we do</div>
+    <div class="services-grid">
+      <div class="service"><span class="idx">01</span><h4>Short &amp; Long Form</h4><p>Reels, TikToks and YouTube-length cuts paced for retention, hook-first and platform-native.</p></div>
+      <div class="service"><span class="idx">02</span><h4>Sports &amp; Gaming</h4><p>Match highlights, football edits and gaming montages synced to beat drops and killcams.</p></div>
+      <div class="service"><span class="idx">03</span><h4>Color Grading</h4><p>Mood-driven grades — from teal-and-orange cinematics to punchy commercial looks.</p></div>
+      <div class="service"><span class="idx">04</span><h4>Ads &amp; eCommerce</h4><p>Performance-first creative for product drops, D2C campaigns and paid social.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section" id="contact">
+  <div class="wrap">
+    <div class="eyebrow" style="justify-content:center;">Got footage that needs a story?</div>
+    <h2>Let's cut<br><span class="accent">something great.</span></h2>
+    <p>Send over your raw files or a brief — we'll come back with a plan, a timeline, and a first cut worth watching.</p>
+    <a class="cta-btn" href="mailto:hello@editkaro.in">
+      Email hello@editkaro.in
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 19L19 5M19 5H8M19 5V16" stroke="#0d0d0f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-note">© 2026 EDITKARO.IN — CUT. GRADE. SHIP.</div>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/script.js"></script>
+
+</body>
+</html>
